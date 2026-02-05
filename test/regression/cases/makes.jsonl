@@ -1,0 +1,1 @@
+{"name":"let rural terrain affect the first three makes","kind":"makes","input":{"familySize":"2","location":"Rural Area","priority":"Safety Features","usage":"Daily Commute"},"expected":["ford","chevrolet","toyota"]}
