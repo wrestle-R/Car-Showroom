@@ -4,13 +4,7 @@ import React, { useState } from "react";
 import { Car, Search as SearchIcon, AlertCircle, Loader2 } from "lucide-react";
 import axios from "axios";
 
-// Define the types for preferences
-interface Preferences {
-  familySize: string;
-  location: string;
-  priority: string;
-  usage: string;
-}
+import { getRecommendedMakes, type Preferences } from "@/lib/recommendations";
 
 // Define the car data structure (from the API response)
 interface CarData {
@@ -40,15 +34,6 @@ const Search: React.FC = () => {
     usage: ["Daily Commute", "Family Trips", "Off-road Adventures", "City Navigation"],
   };
 
-  const carMakes = {
-    sedan: ["toyota", "honda", "bmw"],
-    suv: ["ford", "toyota", "honda"],
-    minivan: ["honda", "toyota", "chrysler"],
-    pickup: ["ford", "chevrolet", "toyota"],
-    compact: ["toyota", "honda", "volkswagen"],
-    luxury: ["bmw", "mercedes-benz", "lexus"],
-  };
-
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => {
     const { name, value } = e.target;
     setPreferences((prev) => ({
@@ -57,17 +42,15 @@ const Search: React.FC = () => {
     }));
   };
 
-  const getRecommendedMakes = ({ familySize, location, priority }: Preferences): string[] => {
-    const size = parseInt(familySize);
-    let makes = size <= 2 ? carMakes.sedan.concat(carMakes.compact) : size <= 4 ? carMakes.suv.concat(carMakes.sedan) : carMakes.minivan.concat(carMakes.suv);
-    if (location === "Rural Area") makes = makes.concat(carMakes.pickup, carMakes.suv);
-    if (priority === "Fuel Efficiency") makes = makes.concat(carMakes.compact);
-    if (priority === "Cargo Space") makes = makes.concat(carMakes.suv, carMakes.minivan);
-    return [...new Set(makes)];
-  };
-
   const fetchCars = async (): Promise<void> => {
     
+    let makes: string[];
+    try {
+      makes = getRecommendedMakes(preferences);
+    } catch (error) {
+      setError(error instanceof Error ? error.message : "Check your preferences.");
+      return;
+    }
     const apiKey = process.env.NEXT_PUBLIC_API_KEY;
     if (!apiKey) {
       setError("API Key is missing. Please check your .env file.");
@@ -77,7 +60,6 @@ const Search: React.FC = () => {
     setLoading(true);
     setError("");
     try {
-      const makes = getRecommendedMakes(preferences).slice(0, 3);
       const responses = await Promise.all(
         makes.map((make) =>
           axios.get("https://api.api-ninjas.com/v1/cars", {

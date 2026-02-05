@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "test:regression": "node --test test/regression/run.cjs"
   },
   "dependencies": {
     "@radix-ui/react-select": "^2.2.6",
