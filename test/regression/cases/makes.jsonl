@@ -1,3 +1,5 @@
 {"name":"let rural terrain affect the first three makes","kind":"makes","input":{"familySize":"2","location":"Rural Area","priority":"Safety Features","usage":"Daily Commute"},"expected":["ford","chevrolet","toyota"]}
 {"name":"reject family size ''","kind":"makes","input":{"familySize":"","location":"Urban City","priority":"Safety Features","usage":"Daily Commute"},"error":"RangeError"}
 {"name":"reject family size ' '","kind":"makes","input":{"familySize":" ","location":"Urban City","priority":"Safety Features","usage":"Daily Commute"},"error":"RangeError"}
+{"name":"reject family size '0'","kind":"makes","input":{"familySize":"0","location":"Urban City","priority":"Safety Features","usage":"Daily Commute"},"error":"RangeError"}
+{"name":"reject family size '-1'","kind":"makes","input":{"familySize":"-1","location":"Urban City","priority":"Safety Features","usage":"Daily Commute"},"error":"RangeError"}
