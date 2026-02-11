@@ -13,3 +13,4 @@
 {"name":"reject family size '0x2'","kind":"makes","input":{"familySize":"0x2","location":"Urban City","priority":"Safety Features","usage":"Daily Commute"},"error":"RangeError"}
 {"name":"reject family size '1/2'","kind":"makes","input":{"familySize":"1/2","location":"Urban City","priority":"Safety Features","usage":"Daily Commute"},"error":"RangeError"}
 {"name":"4 people in suburban area, fuel efficiency, daily commute","kind":"makes","input":{"familySize":"4","location":"Suburban Area","priority":"Fuel Efficiency","usage":"Daily Commute"},"expected":["toyota","honda","volkswagen"]}
+{"name":"4 people in suburban area, performance, city navigation","kind":"makes","input":{"familySize":"4","location":"Suburban Area","priority":"Performance","usage":"City Navigation"},"expected":["toyota","honda","volkswagen"]}
