@@ -3,3 +3,5 @@
 {"name":"reject family size ' '","kind":"makes","input":{"familySize":" ","location":"Urban City","priority":"Safety Features","usage":"Daily Commute"},"error":"RangeError"}
 {"name":"reject family size '0'","kind":"makes","input":{"familySize":"0","location":"Urban City","priority":"Safety Features","usage":"Daily Commute"},"error":"RangeError"}
 {"name":"reject family size '-1'","kind":"makes","input":{"familySize":"-1","location":"Urban City","priority":"Safety Features","usage":"Daily Commute"},"error":"RangeError"}
+{"name":"reject family size '11'","kind":"makes","input":{"familySize":"11","location":"Urban City","priority":"Safety Features","usage":"Daily Commute"},"error":"RangeError"}
+{"name":"reject family size '2.5'","kind":"makes","input":{"familySize":"2.5","location":"Urban City","priority":"Safety Features","usage":"Daily Commute"},"error":"RangeError"}
