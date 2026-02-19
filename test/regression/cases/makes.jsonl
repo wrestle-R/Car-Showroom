@@ -45,3 +45,4 @@
 {"name":"3 people in mixed terrain, performance, daily commute","kind":"makes","input":{"familySize":"3","location":"Mixed Terrain","priority":"Performance","usage":"Daily Commute"},"expected":["bmw","mercedes-benz","lexus"]}
 {"name":"1 people in urban city, cargo space, city navigation","kind":"makes","input":{"familySize":"1","location":"Urban City","priority":"Cargo Space","usage":"City Navigation"},"expected":["ford","toyota","honda"]}
 {"name":"7 people in rural area, performance, city navigation","kind":"makes","input":{"familySize":"7","location":"Rural Area","priority":"Performance","usage":"City Navigation"},"expected":["ford","chevrolet","toyota"]}
+{"name":"4 people in mixed terrain, fuel efficiency, family trips","kind":"makes","input":{"familySize":"4","location":"Mixed Terrain","priority":"Fuel Efficiency","usage":"Family Trips"},"expected":["ford","toyota","honda"]}
