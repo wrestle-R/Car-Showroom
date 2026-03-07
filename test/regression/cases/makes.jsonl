@@ -80,3 +80,4 @@
 {"name":"10 people in suburban area, cargo space, family trips","kind":"makes","input":{"familySize":"10","location":"Suburban Area","priority":"Cargo Space","usage":"Family Trips"},"expected":["honda","toyota","chrysler"]}
 {"name":"6 people in rural area, performance, family trips","kind":"makes","input":{"familySize":"6","location":"Rural Area","priority":"Performance","usage":"Family Trips"},"expected":["ford","chevrolet","toyota"]}
 {"name":"6 people in rural area, performance, city navigation","kind":"makes","input":{"familySize":"6","location":"Rural Area","priority":"Performance","usage":"City Navigation"},"expected":["ford","chevrolet","toyota"]}
+{"name":"6 people in urban city, performance, daily commute","kind":"makes","input":{"familySize":"6","location":"Urban City","priority":"Performance","usage":"Daily Commute"},"expected":["honda","toyota","chrysler"]}
