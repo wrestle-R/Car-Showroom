@@ -121,3 +121,5 @@
 {"name":"10 people in suburban area, safety features, city navigation","kind":"makes","input":{"familySize":"10","location":"Suburban Area","priority":"Safety Features","usage":"City Navigation"},"expected":["honda","toyota","chrysler"]}
 {"name":"2 people in rural area, cargo space, city navigation","kind":"makes","input":{"familySize":"2","location":"Rural Area","priority":"Cargo Space","usage":"City Navigation"},"expected":["ford","chevrolet","toyota"]}
 {"name":"8 people in mixed terrain, safety features, city navigation","kind":"makes","input":{"familySize":"8","location":"Mixed Terrain","priority":"Safety Features","usage":"City Navigation"},"expected":["honda","toyota","chrysler"]}
+{"name":"10 people in suburban area, fuel efficiency, off-road adventures","kind":"makes","input":{"familySize":"10","location":"Suburban Area","priority":"Fuel Efficiency","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
+{"name":"3 people in mixed terrain, cargo space, family trips","kind":"makes","input":{"familySize":"3","location":"Mixed Terrain","priority":"Cargo Space","usage":"Family Trips"},"expected":["ford","toyota","honda"]}
