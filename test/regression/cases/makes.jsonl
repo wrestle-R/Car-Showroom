@@ -135,3 +135,4 @@
 {"name":"4 people in rural area, fuel efficiency, family trips","kind":"makes","input":{"familySize":"4","location":"Rural Area","priority":"Fuel Efficiency","usage":"Family Trips"},"expected":["ford","chevrolet","toyota"]}
 {"name":"3 people in rural area, fuel efficiency, daily commute","kind":"makes","input":{"familySize":"3","location":"Rural Area","priority":"Fuel Efficiency","usage":"Daily Commute"},"expected":["ford","chevrolet","toyota"]}
 {"name":"8 people in mixed terrain, safety features, daily commute","kind":"makes","input":{"familySize":"8","location":"Mixed Terrain","priority":"Safety Features","usage":"Daily Commute"},"expected":["honda","toyota","chrysler"]}
+{"name":"7 people in mixed terrain, fuel efficiency, family trips","kind":"makes","input":{"familySize":"7","location":"Mixed Terrain","priority":"Fuel Efficiency","usage":"Family Trips"},"expected":["honda","toyota","chrysler"]}
