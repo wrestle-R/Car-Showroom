@@ -155,3 +155,4 @@
 {"name":"9 people in urban city, fuel efficiency, city navigation","kind":"makes","input":{"familySize":"9","location":"Urban City","priority":"Fuel Efficiency","usage":"City Navigation"},"expected":["honda","toyota","chrysler"]}
 {"name":"3 people in urban city, fuel efficiency, family trips","kind":"makes","input":{"familySize":"3","location":"Urban City","priority":"Fuel Efficiency","usage":"Family Trips"},"expected":["ford","toyota","honda"]}
 {"name":"7 people in rural area, safety features, family trips","kind":"makes","input":{"familySize":"7","location":"Rural Area","priority":"Safety Features","usage":"Family Trips"},"expected":["ford","chevrolet","toyota"]}
+{"name":"6 people in urban city, cargo space, off-road adventures","kind":"makes","input":{"familySize":"6","location":"Urban City","priority":"Cargo Space","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
