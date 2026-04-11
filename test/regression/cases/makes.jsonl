@@ -217,3 +217,5 @@
 {"name":"1 people in suburban area, safety features, daily commute","kind":"makes","input":{"familySize":"1","location":"Suburban Area","priority":"Safety Features","usage":"Daily Commute"},"expected":["toyota","honda","bmw"]}
 {"name":"4 people in mixed terrain, cargo space, family trips","kind":"makes","input":{"familySize":"4","location":"Mixed Terrain","priority":"Cargo Space","usage":"Family Trips"},"expected":["ford","toyota","honda"]}
 {"name":"10 people in urban city, cargo space, city navigation","kind":"makes","input":{"familySize":"10","location":"Urban City","priority":"Cargo Space","usage":"City Navigation"},"expected":["honda","toyota","chrysler"]}
+{"name":"10 people in mixed terrain, performance, city navigation","kind":"makes","input":{"familySize":"10","location":"Mixed Terrain","priority":"Performance","usage":"City Navigation"},"expected":["honda","toyota","chrysler"]}
+{"name":"8 people in urban city, fuel efficiency, family trips","kind":"makes","input":{"familySize":"8","location":"Urban City","priority":"Fuel Efficiency","usage":"Family Trips"},"expected":["honda","toyota","chrysler"]}
