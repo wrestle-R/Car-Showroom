@@ -202,3 +202,4 @@
 {"name":"1 people in suburban area, safety features, off-road adventures","kind":"makes","input":{"familySize":"1","location":"Suburban Area","priority":"Safety Features","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
 {"name":"7 people in rural area, performance, family trips","kind":"makes","input":{"familySize":"7","location":"Rural Area","priority":"Performance","usage":"Family Trips"},"expected":["ford","chevrolet","toyota"]}
 {"name":"7 people in mixed terrain, performance, family trips","kind":"makes","input":{"familySize":"7","location":"Mixed Terrain","priority":"Performance","usage":"Family Trips"},"expected":["honda","toyota","chrysler"]}
+{"name":"7 people in mixed terrain, safety features, off-road adventures","kind":"makes","input":{"familySize":"7","location":"Mixed Terrain","priority":"Safety Features","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
