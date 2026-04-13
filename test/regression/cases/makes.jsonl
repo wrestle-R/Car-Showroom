@@ -210,3 +210,4 @@
 {"name":"1 people in rural area, cargo space, off-road adventures","kind":"makes","input":{"familySize":"1","location":"Rural Area","priority":"Cargo Space","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
 {"name":"4 people in urban city, cargo space, family trips","kind":"makes","input":{"familySize":"4","location":"Urban City","priority":"Cargo Space","usage":"Family Trips"},"expected":["ford","toyota","honda"]}
 {"name":"4 people in urban city, fuel efficiency, family trips","kind":"makes","input":{"familySize":"4","location":"Urban City","priority":"Fuel Efficiency","usage":"Family Trips"},"expected":["ford","toyota","honda"]}
+{"name":"9 people in mixed terrain, cargo space, off-road adventures","kind":"makes","input":{"familySize":"9","location":"Mixed Terrain","priority":"Cargo Space","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
