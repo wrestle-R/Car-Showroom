@@ -214,3 +214,4 @@
 {"name":"2 people in suburban area, performance, daily commute","kind":"makes","input":{"familySize":"2","location":"Suburban Area","priority":"Performance","usage":"Daily Commute"},"expected":["bmw","mercedes-benz","lexus"]}
 {"name":"8 people in urban city, performance, city navigation","kind":"makes","input":{"familySize":"8","location":"Urban City","priority":"Performance","usage":"City Navigation"},"expected":["honda","toyota","chrysler"]}
 {"name":"1 people in urban city, performance, off-road adventures","kind":"makes","input":{"familySize":"1","location":"Urban City","priority":"Performance","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
+{"name":"1 people in suburban area, safety features, daily commute","kind":"makes","input":{"familySize":"1","location":"Suburban Area","priority":"Safety Features","usage":"Daily Commute"},"expected":["toyota","honda","bmw"]}
