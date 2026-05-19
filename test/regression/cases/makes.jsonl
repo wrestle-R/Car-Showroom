@@ -261,3 +261,4 @@
 {"name":"4 people in suburban area, fuel efficiency, family trips","kind":"makes","input":{"familySize":"4","location":"Suburban Area","priority":"Fuel Efficiency","usage":"Family Trips"},"expected":["ford","toyota","honda"]}
 {"name":"3 people in suburban area, cargo space, city navigation","kind":"makes","input":{"familySize":"3","location":"Suburban Area","priority":"Cargo Space","usage":"City Navigation"},"expected":["ford","toyota","honda"]}
 {"name":"6 people in rural area, fuel efficiency, family trips","kind":"makes","input":{"familySize":"6","location":"Rural Area","priority":"Fuel Efficiency","usage":"Family Trips"},"expected":["ford","chevrolet","toyota"]}
+{"name":"10 people in mixed terrain, performance, off-road adventures","kind":"makes","input":{"familySize":"10","location":"Mixed Terrain","priority":"Performance","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
