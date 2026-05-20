@@ -276,3 +276,4 @@
 {"name":"10 people in suburban area, fuel efficiency, city navigation","kind":"makes","input":{"familySize":"10","location":"Suburban Area","priority":"Fuel Efficiency","usage":"City Navigation"},"expected":["honda","toyota","chrysler"]}
 {"name":"5 people in suburban area, fuel efficiency, off-road adventures","kind":"makes","input":{"familySize":"5","location":"Suburban Area","priority":"Fuel Efficiency","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
 {"name":"3 people in suburban area, fuel efficiency, city navigation","kind":"makes","input":{"familySize":"3","location":"Suburban Area","priority":"Fuel Efficiency","usage":"City Navigation"},"expected":["toyota","honda","volkswagen"]}
+{"name":"9 people in urban city, safety features, daily commute","kind":"makes","input":{"familySize":"9","location":"Urban City","priority":"Safety Features","usage":"Daily Commute"},"expected":["honda","toyota","chrysler"]}
