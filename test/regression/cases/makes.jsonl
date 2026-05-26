@@ -322,3 +322,4 @@
 {"name":"8 people in rural area, cargo space, daily commute","kind":"makes","input":{"familySize":"8","location":"Rural Area","priority":"Cargo Space","usage":"Daily Commute"},"expected":["ford","chevrolet","toyota"]}
 {"name":"3 people in rural area, safety features, off-road adventures","kind":"makes","input":{"familySize":"3","location":"Rural Area","priority":"Safety Features","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
 {"name":"7 people in mixed terrain, cargo space, off-road adventures","kind":"makes","input":{"familySize":"7","location":"Mixed Terrain","priority":"Cargo Space","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
+{"name":"6 people in suburban area, cargo space, off-road adventures","kind":"makes","input":{"familySize":"6","location":"Suburban Area","priority":"Cargo Space","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
