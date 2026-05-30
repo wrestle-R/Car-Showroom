@@ -334,3 +334,4 @@
 {"name":"1 people in rural area, safety features, city navigation","kind":"makes","input":{"familySize":"1","location":"Rural Area","priority":"Safety Features","usage":"City Navigation"},"expected":["ford","chevrolet","toyota"]}
 {"name":"10 people in urban city, performance, city navigation","kind":"makes","input":{"familySize":"10","location":"Urban City","priority":"Performance","usage":"City Navigation"},"expected":["honda","toyota","chrysler"]}
 {"name":"4 people in urban city, safety features, daily commute","kind":"makes","input":{"familySize":"4","location":"Urban City","priority":"Safety Features","usage":"Daily Commute"},"expected":["ford","toyota","honda"]}
+{"name":"2 people in mixed terrain, safety features, city navigation","kind":"makes","input":{"familySize":"2","location":"Mixed Terrain","priority":"Safety Features","usage":"City Navigation"},"expected":["toyota","honda","volkswagen"]}
