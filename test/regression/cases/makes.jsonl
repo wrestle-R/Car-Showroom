@@ -421,3 +421,4 @@
 {"name":"4 people in urban city, performance, city navigation","kind":"makes","input":{"familySize":"4","location":"Urban City","priority":"Performance","usage":"City Navigation"},"expected":["toyota","honda","volkswagen"]}
 {"name":"3 people in suburban area, cargo space, off-road adventures","kind":"makes","input":{"familySize":"3","location":"Suburban Area","priority":"Cargo Space","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
 {"name":"3 people in urban city, performance, off-road adventures","kind":"makes","input":{"familySize":"3","location":"Urban City","priority":"Performance","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
+{"name":"8 people in suburban area, safety features, city navigation","kind":"makes","input":{"familySize":"8","location":"Suburban Area","priority":"Safety Features","usage":"City Navigation"},"expected":["honda","toyota","chrysler"]}
