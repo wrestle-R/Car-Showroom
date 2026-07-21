@@ -445,3 +445,4 @@
 {"name":"1 people in rural area, performance, city navigation","kind":"makes","input":{"familySize":"1","location":"Rural Area","priority":"Performance","usage":"City Navigation"},"expected":["ford","chevrolet","toyota"]}
 {"name":"1 people in rural area, fuel efficiency, daily commute","kind":"makes","input":{"familySize":"1","location":"Rural Area","priority":"Fuel Efficiency","usage":"Daily Commute"},"expected":["ford","chevrolet","toyota"]}
 {"name":"1 people in rural area, safety features, daily commute","kind":"makes","input":{"familySize":"1","location":"Rural Area","priority":"Safety Features","usage":"Daily Commute"},"expected":["ford","chevrolet","toyota"]}
+{"name":"9 people in urban city, fuel efficiency, daily commute","kind":"makes","input":{"familySize":"9","location":"Urban City","priority":"Fuel Efficiency","usage":"Daily Commute"},"expected":["honda","toyota","chrysler"]}
