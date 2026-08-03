@@ -455,3 +455,4 @@
 {"name":"8 people in rural area, safety features, family trips","kind":"makes","input":{"familySize":"8","location":"Rural Area","priority":"Safety Features","usage":"Family Trips"},"expected":["ford","chevrolet","toyota"]}
 {"name":"6 people in urban city, fuel efficiency, city navigation","kind":"makes","input":{"familySize":"6","location":"Urban City","priority":"Fuel Efficiency","usage":"City Navigation"},"expected":["honda","toyota","chrysler"]}
 {"name":"10 people in mixed terrain, performance, family trips","kind":"makes","input":{"familySize":"10","location":"Mixed Terrain","priority":"Performance","usage":"Family Trips"},"expected":["honda","toyota","chrysler"]}
+{"name":"5 people in rural area, performance, off-road adventures","kind":"makes","input":{"familySize":"5","location":"Rural Area","priority":"Performance","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
