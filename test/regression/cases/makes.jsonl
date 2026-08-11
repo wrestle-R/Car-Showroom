@@ -463,3 +463,4 @@
 {"name":"1 people in mixed terrain, safety features, city navigation","kind":"makes","input":{"familySize":"1","location":"Mixed Terrain","priority":"Safety Features","usage":"City Navigation"},"expected":["toyota","honda","volkswagen"]}
 {"name":"8 people in rural area, fuel efficiency, daily commute","kind":"makes","input":{"familySize":"8","location":"Rural Area","priority":"Fuel Efficiency","usage":"Daily Commute"},"expected":["ford","chevrolet","toyota"]}
 {"name":"3 people in suburban area, fuel efficiency, off-road adventures","kind":"makes","input":{"familySize":"3","location":"Suburban Area","priority":"Fuel Efficiency","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
+{"name":"2 people in urban city, performance, family trips","kind":"makes","input":{"familySize":"2","location":"Urban City","priority":"Performance","usage":"Family Trips"},"expected":["ford","toyota","honda"]}
