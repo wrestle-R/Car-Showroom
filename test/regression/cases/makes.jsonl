@@ -502,3 +502,4 @@
 {"name":"10 people in urban city, fuel efficiency, city navigation","kind":"makes","input":{"familySize":"10","location":"Urban City","priority":"Fuel Efficiency","usage":"City Navigation"},"expected":["honda","toyota","chrysler"]}
 {"name":"5 people in mixed terrain, safety features, off-road adventures","kind":"makes","input":{"familySize":"5","location":"Mixed Terrain","priority":"Safety Features","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
 {"name":"9 people in rural area, fuel efficiency, off-road adventures","kind":"makes","input":{"familySize":"9","location":"Rural Area","priority":"Fuel Efficiency","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
+{"name":"1 people in suburban area, performance, off-road adventures","kind":"makes","input":{"familySize":"1","location":"Suburban Area","priority":"Performance","usage":"Off-road Adventures"},"expected":["ford","chevrolet","toyota"]}
